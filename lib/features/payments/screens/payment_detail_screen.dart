@@ -66,7 +66,7 @@ class _PaymentBody extends StatelessWidget {
               borderRadius: BorderRadius.circular(16),
               boxShadow: [
                 BoxShadow(
-                  color: (payment.isCompleted ? kGreen : kRed).withOpacity(0.25),
+                  color: (payment.isCompleted ? kGreen : kRed).withValues(alpha: 0.25),
                   blurRadius: 14,
                   offset: const Offset(0, 5),
                 ),

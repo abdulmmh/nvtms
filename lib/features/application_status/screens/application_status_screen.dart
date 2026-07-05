@@ -49,8 +49,8 @@ class ApplicationStatusScreen extends ConsumerWidget {
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(
                   color: isPending
-                      ? const Color(0xFFE65100).withOpacity(0.4)
-                      : const Color(0xFFC62828).withOpacity(0.4),
+                      ? const Color(0xFFE65100).withValues(alpha: 0.4)
+                      : const Color(0xFFC62828).withValues(alpha: 0.4),
                   width: 1,
                 ),
               ),
@@ -64,7 +64,7 @@ class ApplicationStatusScreen extends ConsumerWidget {
                       color: (isPending
                               ? const Color(0xFFE65100)
                               : const Color(0xFFC62828))
-                          .withOpacity(0.1),
+                          .withValues(alpha: 0.1),
                       shape: BoxShape.circle,
                     ),
                     child: Icon(
@@ -87,7 +87,7 @@ class ApplicationStatusScreen extends ConsumerWidget {
                       color: (isPending
                               ? const Color(0xFFE65100)
                               : const Color(0xFFC62828))
-                          .withOpacity(0.1),
+                          .withValues(alpha: 0.1),
                       borderRadius: BorderRadius.circular(20),
                     ),
                     child: Text(
@@ -153,10 +153,10 @@ class ApplicationStatusScreen extends ConsumerWidget {
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: const Color(0xFF1565C0).withOpacity(0.06),
+                color: const Color(0xFF1565C0).withValues(alpha: 0.06),
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(
-                  color: const Color(0xFF1565C0).withOpacity(0.2),
+                  color: const Color(0xFF1565C0).withValues(alpha: 0.2),
                 ),
               ),
               child: Row(

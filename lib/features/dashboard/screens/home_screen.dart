@@ -59,7 +59,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               onTap: () => _showAccountSheet(context),
               child: CircleAvatar(
                 radius: 17,
-                backgroundColor: Colors.white.withOpacity(0.2),
+                backgroundColor: Colors.white.withValues(alpha: 0.2),
                 child: Text(
                   (authUser?.fullName.isNotEmpty == true
                           ? authUser!.fullName
@@ -155,7 +155,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 child: Row(
                   children: [
                     CircleAvatar(
-                      backgroundColor: const Color(0xFF006B5E).withOpacity(0.15),
+                      backgroundColor: const Color(0xFF006B5E).withValues(alpha: 0.15),
                       child: Text(
                         (user?.fullName.isNotEmpty == true
                                 ? user!.fullName
@@ -249,7 +249,7 @@ class _ProfileCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF006B5E).withOpacity(0.28),
+            color: const Color(0xFF006B5E).withValues(alpha: 0.28),
             blurRadius: 14,
             offset: const Offset(0, 5),
           ),
@@ -260,7 +260,7 @@ class _ProfileCard extends StatelessWidget {
           // Avatar
           CircleAvatar(
             radius: 32,
-            backgroundColor: Colors.white.withOpacity(0.2),
+            backgroundColor: Colors.white.withValues(alpha: 0.2),
             child: Text(
               initial,
               style: const TextStyle(
@@ -289,7 +289,7 @@ class _ProfileCard extends StatelessWidget {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.18),
+                    color: Colors.white.withValues(alpha: 0.18),
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: Text(
@@ -440,33 +440,33 @@ class _MenuGrid extends StatelessWidget {
     switch (category) {
       case 'Business':
         return [
-          _MenuItem('My TIN',          Icons.credit_card,       '/tin',              const Color(0xFF1565C0)),
-          _MenuItem('VAT Registration', Icons.business,          '/vat-registration', const Color(0xFF2E7D32)),
-          _MenuItem('VAT Returns',      Icons.receipt_long,      '/vat-returns',      const Color(0xFF6A1B9A)),
-          _MenuItem('Payments',         Icons.payment,           '/payments',         const Color(0xFFE65100)),
-          _MenuItem('Notices',          Icons.notifications,     '/notices',          const Color(0xFFC62828)),
-          _MenuItem('My Audits',        Icons.manage_search,     '/audits',           const Color(0xFF37474F)),
+          const _MenuItem('My TIN',          Icons.credit_card,       '/tin',              Color(0xFF1565C0)),
+          const _MenuItem('VAT Registration', Icons.business,          '/vat-registration', Color(0xFF2E7D32)),
+          const _MenuItem('VAT Returns',      Icons.receipt_long,      '/vat-returns',      Color(0xFF6A1B9A)),
+          const _MenuItem('Payments',         Icons.payment,           '/payments',         Color(0xFFE65100)),
+          const _MenuItem('Notices',          Icons.notifications,     '/notices',          Color(0xFFC62828)),
+          const _MenuItem('My Audits',        Icons.manage_search,     '/audits',           Color(0xFF37474F)),
         ];
       case 'Organization':
         return [
-          _MenuItem('My TIN',           Icons.credit_card,       '/tin',              const Color(0xFF1565C0)),
-          _MenuItem('Income Tax Return', Icons.description,       '/itr',             const Color(0xFF6A1B9A)),
-          _MenuItem('Documents',        Icons.folder_outlined,   '/documents',        const Color(0xFFE65100)),
-          _MenuItem('Payments',         Icons.payment,           '/payments',         const Color(0xFF00695C)),
-          _MenuItem('Notices',          Icons.notifications,     '/notices',          const Color(0xFFC62828)),
-          _MenuItem('My Audits',        Icons.manage_search,     '/audits',           const Color(0xFF37474F)),
-          _MenuItem('My Appeals',       Icons.gavel,             '/appeals',          const Color(0xFF4527A0)),
+          const _MenuItem('My TIN',           Icons.credit_card,       '/tin',              Color(0xFF1565C0)),
+          const _MenuItem('Income Tax Return', Icons.description,       '/itr',             Color(0xFF6A1B9A)),
+          const _MenuItem('Documents',        Icons.folder_outlined,   '/documents',        Color(0xFFE65100)),
+          const _MenuItem('Payments',         Icons.payment,           '/payments',         Color(0xFF00695C)),
+          const _MenuItem('Notices',          Icons.notifications,     '/notices',          Color(0xFFC62828)),
+          const _MenuItem('My Audits',        Icons.manage_search,     '/audits',           Color(0xFF37474F)),
+          const _MenuItem('My Appeals',       Icons.gavel,             '/appeals',          Color(0xFF4527A0)),
         ];
       default: // Individual
         return [
-          _MenuItem('My TIN',           Icons.credit_card,       '/tin',              const Color(0xFF1565C0)),
-          _MenuItem('My Businesses',    Icons.store_outlined,    '/businesses',       const Color(0xFF2E7D32)),
-          _MenuItem('Income Tax Return', Icons.description,      '/itr',             const Color(0xFF6A1B9A)),
-          _MenuItem('AIT',              Icons.analytics_outlined, '/ait',            const Color(0xFF00695C)),
-          _MenuItem('Payments',         Icons.payment,           '/payments',         const Color(0xFFE65100)),
-          _MenuItem('Notices',          Icons.notifications,     '/notices',          const Color(0xFFC62828)),
-          _MenuItem('My Audits',        Icons.manage_search,     '/audits',           const Color(0xFF37474F)),
-          _MenuItem('My Appeals',       Icons.gavel,             '/appeals',          const Color(0xFF4527A0)),
+          const _MenuItem('My TIN',           Icons.credit_card,       '/tin',              Color(0xFF1565C0)),
+          const _MenuItem('My Businesses',    Icons.store_outlined,    '/businesses',       Color(0xFF2E7D32)),
+          const _MenuItem('Income Tax Return', Icons.description,      '/itr',             Color(0xFF6A1B9A)),
+          const _MenuItem('AIT',              Icons.analytics_outlined, '/ait',            Color(0xFF00695C)),
+          const _MenuItem('Payments',         Icons.payment,           '/payments',         Color(0xFFE65100)),
+          const _MenuItem('Notices',          Icons.notifications,     '/notices',          Color(0xFFC62828)),
+          const _MenuItem('My Audits',        Icons.manage_search,     '/audits',           Color(0xFF37474F)),
+          const _MenuItem('My Appeals',       Icons.gavel,             '/appeals',          Color(0xFF4527A0)),
         ];
     }
   }
@@ -523,7 +523,7 @@ class _MenuCard extends StatelessWidget {
                 width: 40,
                 height: 40,
                 decoration: BoxDecoration(
-                  color: item.color.withOpacity(0.1),
+                  color: item.color.withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Icon(item.icon, color: item.color, size: 22),

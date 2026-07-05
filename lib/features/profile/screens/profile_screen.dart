@@ -163,7 +163,7 @@ class _ProfileHeader extends StatelessWidget {
             children: [
               CircleAvatar(
                 radius: 48,
-                backgroundColor: const Color(0xFF006B5E).withOpacity(0.12),
+                backgroundColor: const Color(0xFF006B5E).withValues(alpha: 0.12),
                 backgroundImage: photoUrl != null ? NetworkImage(photoUrl) : null,
                 child: photoUrl == null
                     ? Text(

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../models/business.dart';
 import '../../../shared/widgets/info_row.dart';
-import '../../../shared/widgets/status_badge.dart';
 
 class BusinessDetailScreen extends StatelessWidget {
   final Business business;
@@ -36,7 +35,7 @@ class BusinessDetailScreen extends StatelessWidget {
                 borderRadius: BorderRadius.circular(14),
                 boxShadow: [
                   BoxShadow(
-                    color: const Color(0xFF2E7D32).withOpacity(0.25),
+                    color: const Color(0xFF2E7D32).withValues(alpha: 0.25),
                     blurRadius: 12,
                     offset: const Offset(0, 4),
                   ),
@@ -48,7 +47,7 @@ class BusinessDetailScreen extends StatelessWidget {
                     width: 52,
                     height: 52,
                     decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.15),
+                      color: Colors.white.withValues(alpha: 0.15),
                       borderRadius: BorderRadius.circular(10),
                     ),
                     child: const Icon(
@@ -75,7 +74,7 @@ class BusinessDetailScreen extends StatelessWidget {
                           Text(
                             business.businessType!,
                             style: TextStyle(
-                              color: Colors.white.withOpacity(0.75),
+                              color: Colors.white.withValues(alpha: 0.75),
                               fontSize: 12,
                             ),
                           ),
@@ -191,9 +190,9 @@ class _WhiteBadge extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
-        color:        color.withOpacity(0.2),
+        color:        color.withValues(alpha: 0.2),
         borderRadius: BorderRadius.circular(20),
-        border:       Border.all(color: color.withOpacity(0.4)),
+        border:       Border.all(color: color.withValues(alpha: 0.4)),
       ),
       child: Text(
         text,

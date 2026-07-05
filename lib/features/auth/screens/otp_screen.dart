@@ -6,7 +6,6 @@ import 'package:go_router/go_router.dart';
 import '../providers/auth_notifier.dart';
 import '../../../core/constants/api_endpoints.dart';
 import '../../../core/network/dio_client.dart';
-import '../../../core/services/storage_service.dart';
 import '../../../models/auth_user.dart';
 import '../../../shared/widgets/app_snackbar.dart';
 
@@ -104,7 +103,7 @@ class _OtpScreenState extends ConsumerState<OtpScreen> {
                     width: 72,
                     height: 72,
                     decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.12),
+                      color: Colors.white.withValues(alpha: 0.12),
                       shape: BoxShape.circle,
                     ),
                     child: const Icon(
@@ -127,7 +126,7 @@ class _OtpScreenState extends ConsumerState<OtpScreen> {
                     'Enter the 6-digit code sent to\n${widget.email}',
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.72),
+                      color: Colors.white.withValues(alpha: 0.72),
                       fontSize: 13,
                       height: 1.5,
                     ),

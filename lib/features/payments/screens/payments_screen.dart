@@ -209,7 +209,7 @@ class _PaymentCard extends StatelessWidget {
                 width: 44,
                 height: 44,
                 decoration: BoxDecoration(
-                  color: const Color(0xFFE65100).withOpacity(0.1),
+                  color: const Color(0xFFE65100).withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: const Icon(Icons.payment, color: Color(0xFFE65100), size: 22),

@@ -58,9 +58,9 @@ class StatusBadge extends StatelessWidget {
         vertical:   small ? 3  : 5,
       ),
       decoration: BoxDecoration(
-        color:        _color.withOpacity(0.1),
+        color:        _color.withValues(alpha: 0.1),
         borderRadius: BorderRadius.circular(20),
-        border:       Border.all(color: _color.withOpacity(0.3)),
+        border:       Border.all(color: _color.withValues(alpha: 0.3)),
       ),
       child: Text(
         _label,

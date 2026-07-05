@@ -114,7 +114,7 @@ class _StatsSection extends StatelessWidget {
         borderRadius: BorderRadius.circular(14),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF006B5E).withOpacity(0.25),
+            color: const Color(0xFF006B5E).withValues(alpha: 0.25),
             blurRadius: 12, offset: const Offset(0, 4),
           ),
         ],
@@ -237,7 +237,7 @@ class _ItrCard extends StatelessWidget {
                   Container(
                     width: 44, height: 44,
                     decoration: BoxDecoration(
-                      color: const Color(0xFF6A1B9A).withOpacity(0.1),
+                      color: const Color(0xFF6A1B9A).withValues(alpha: 0.1),
                       borderRadius: BorderRadius.circular(10),
                     ),
                     child: const Icon(Icons.description, color: Color(0xFF6A1B9A), size: 22),

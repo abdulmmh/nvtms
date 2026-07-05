@@ -56,7 +56,7 @@ class _VatBody extends StatelessWidget {
                 begin: Alignment.topLeft, end: Alignment.bottomRight,
               ),
               borderRadius: BorderRadius.circular(14),
-              boxShadow: [BoxShadow(color: const Color(0xFF1565C0).withOpacity(0.25), blurRadius: 12, offset: const Offset(0, 4))],
+              boxShadow: [BoxShadow(color: const Color(0xFF1565C0).withValues(alpha: 0.25), blurRadius: 12, offset: const Offset(0, 4))],
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -119,10 +119,10 @@ class _VatBody extends StatelessWidget {
             width: double.infinity,
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
-              color: (netVat > 0 ? kRed : kGreen).withOpacity(0.06),
+              color: (netVat > 0 ? kRed : kGreen).withValues(alpha: 0.06),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: (netVat > 0 ? kRed : kGreen).withOpacity(0.25),
+                color: (netVat > 0 ? kRed : kGreen).withValues(alpha: 0.25),
               ),
             ),
             child: Column(
@@ -138,8 +138,8 @@ class _VatBody extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text('(−) Input VAT', style: TextStyle(color: kGreen, fontSize: 13)),
-                    Text('(${fmtCurrency(vat.inputVat)})', style: TextStyle(color: kGreen, fontWeight: FontWeight.w600, fontSize: 13)),
+                    const Text('(−) Input VAT', style: TextStyle(color: kGreen, fontSize: 13)),
+                    Text('(${fmtCurrency(vat.inputVat)})', style: const TextStyle(color: kGreen, fontWeight: FontWeight.w600, fontSize: 13)),
                   ],
                 ),
                 const SizedBox(height: 12),

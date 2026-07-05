@@ -79,7 +79,7 @@ class _HeaderCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(14),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF6A1B9A).withOpacity(0.25),
+            color: const Color(0xFF6A1B9A).withValues(alpha: 0.25),
             blurRadius: 14, offset: const Offset(0, 5),
           ),
         ],

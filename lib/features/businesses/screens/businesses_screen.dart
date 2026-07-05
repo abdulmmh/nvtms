@@ -94,7 +94,7 @@ class _BusinessCard extends StatelessWidget {
                 width: 48,
                 height: 48,
                 decoration: BoxDecoration(
-                  color: const Color(0xFF2E7D32).withOpacity(0.1),
+                  color: const Color(0xFF2E7D32).withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: const Icon(
@@ -145,13 +145,13 @@ class _BusinessCard extends StatelessWidget {
                           ),
                           decoration: BoxDecoration(
                             color: business.hasVatRegistration
-                                ? const Color(0xFF1565C0).withOpacity(0.1)
-                                : Colors.grey.withOpacity(0.1),
+                                ? const Color(0xFF1565C0).withValues(alpha: 0.1)
+                                : Colors.grey.withValues(alpha: 0.1),
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(
                               color: business.hasVatRegistration
-                                  ? const Color(0xFF1565C0).withOpacity(0.3)
-                                  : Colors.grey.withOpacity(0.3),
+                                  ? const Color(0xFF1565C0).withValues(alpha: 0.3)
+                                  : Colors.grey.withValues(alpha: 0.3),
                             ),
                           ),
                           child: Text(

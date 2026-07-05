@@ -112,7 +112,7 @@ class _NoticeCard extends StatelessWidget {
           border: Border.all(
             color: isRead
                 ? const Color(0xFFE8ECEF)
-                : const Color(0xFF006B5E).withOpacity(0.5),
+                : const Color(0xFF006B5E).withValues(alpha: 0.5),
             width: isRead ? 0.5 : 1,
           ),
         ),
@@ -127,7 +127,7 @@ class _NoticeCard extends StatelessWidget {
               decoration: BoxDecoration(
                 color: isRead
                     ? Colors.grey.shade100
-                    : const Color(0xFF006B5E).withOpacity(0.1),
+                    : const Color(0xFF006B5E).withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(8),
               ),
               child: Icon(

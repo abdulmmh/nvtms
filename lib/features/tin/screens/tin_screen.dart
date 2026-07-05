@@ -5,7 +5,6 @@ import 'package:url_launcher/url_launcher.dart';
 import '../providers/tin_notifier.dart';
 import '../../auth/providers/auth_notifier.dart';
 import '../../../shared/widgets/app_snackbar.dart';
-import '../../../shared/widgets/status_badge.dart';
 
 class TinScreen extends ConsumerStatefulWidget {
   const TinScreen({super.key});
@@ -105,7 +104,7 @@ class _TinBody extends StatelessWidget {
               borderRadius: BorderRadius.circular(18),
               boxShadow: [
                 BoxShadow(
-                  color: const Color(0xFF006B5E).withOpacity(0.3),
+                  color: const Color(0xFF006B5E).withValues(alpha: 0.3),
                   blurRadius: 16,
                   offset: const Offset(0, 6),
                 ),
@@ -139,7 +138,7 @@ class _TinBody extends StatelessWidget {
                         Text(
                           'National VAT & Tax Portal',
                           style: TextStyle(
-                            color: Colors.white.withOpacity(0.7),
+                            color: Colors.white.withValues(alpha: 0.7),
                             fontSize: 10,
                           ),
                         ),
@@ -153,8 +152,8 @@ class _TinBody extends StatelessWidget {
                       ),
                       decoration: BoxDecoration(
                         color: (tin.isActive as bool)
-                            ? const Color(0xFF1A7A4A).withOpacity(0.3)
-                            : Colors.red.withOpacity(0.3),
+                            ? const Color(0xFF1A7A4A).withValues(alpha: 0.3)
+                            : Colors.red.withValues(alpha: 0.3),
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(
                           color: (tin.isActive as bool)
@@ -182,7 +181,7 @@ class _TinBody extends StatelessWidget {
                 Text(
                   'TAX IDENTIFICATION NUMBER',
                   style: TextStyle(
-                    color: Colors.white.withOpacity(0.6),
+                    color: Colors.white.withValues(alpha: 0.6),
                     fontSize: 10,
                     letterSpacing: 1.5,
                     fontWeight: FontWeight.w500,
@@ -234,7 +233,7 @@ class _TinBody extends StatelessWidget {
                         Text(
                           'TAXPAYER',
                           style: TextStyle(
-                            color: Colors.white.withOpacity(0.5),
+                            color: Colors.white.withValues(alpha: 0.5),
                             fontSize: 9,
                             letterSpacing: 1,
                           ),
@@ -256,7 +255,7 @@ class _TinBody extends StatelessWidget {
                         Text(
                           'ISSUED DATE',
                           style: TextStyle(
-                            color: Colors.white.withOpacity(0.5),
+                            color: Colors.white.withValues(alpha: 0.5),
                             fontSize: 9,
                             letterSpacing: 1,
                           ),
@@ -296,10 +295,10 @@ class _TinBody extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
-              color: const Color(0xFF1565C0).withOpacity(0.06),
+              color: const Color(0xFF1565C0).withValues(alpha: 0.06),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: const Color(0xFF1565C0).withOpacity(0.2),
+                color: const Color(0xFF1565C0).withValues(alpha: 0.2),
               ),
             ),
             child: Row(

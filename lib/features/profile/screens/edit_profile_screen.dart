@@ -318,7 +318,7 @@ class _EditProfileScreenState extends ConsumerState<EditProfileScreen> {
               children: [
                 CircleAvatar(
                   radius: 50,
-                  backgroundColor: const Color(0xFF006B5E).withOpacity(0.12),
+                  backgroundColor: const Color(0xFF006B5E).withValues(alpha: 0.12),
                   backgroundImage: hasPickedPhoto
                       ? FileImage(_pickedPhoto!) as ImageProvider
                       : hasServerPhoto
@@ -432,7 +432,7 @@ class _EditProfileScreenState extends ConsumerState<EditProfileScreen> {
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: DropdownButtonFormField<String>(
-        value: _gender,
+        initialValue: _gender,
         decoration: const InputDecoration(
           labelText:  'Gender',
           prefixIcon: Icon(Icons.wc_outlined, size: 18),

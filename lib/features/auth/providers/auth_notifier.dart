@@ -32,10 +32,8 @@ class AuthState {
 class AuthNotifier extends StateNotifier<AuthState> {
   final Dio _dio;
 
-  AuthNotifier(this._dio, {bool restoreSession = true}) : super(const AuthState()) {
-    if (restoreSession) {
-      _restoreSession(); // equivalent of Angular APP_INITIALIZER reading localStorage
-    }
+  AuthNotifier(this._dio) : super(const AuthState()) {
+    _restoreSession(); // equivalent of Angular APP_INITIALIZER reading localStorage
   }
 
   // Restore persisted session on app start
